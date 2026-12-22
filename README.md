@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/profile-banner.svg" width="100%" alt="Ali Aqil — AI Engineering, Applied ML, and MLOps" />
+
+</div>
+
+<div align="center">
+
 # Ali Aqil
 
 ### AI Engineering · Applied Machine Learning · MLOps
