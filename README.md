@@ -1,66 +1,46 @@
 <div align="center">
 
-# `ALIAQIL@github`
+# Ali Aqil
 
-```text
-              █████   █████        ┌──────────────────────────────┐
-             ██   ██ ██   ██       │  USER    : Ali Aqil          │
-             ███████ ███████       │  ROLE    : AI/ML Student      │
-             ██   ██ ██   ██       │  SCHOOL  : ENSIAS            │
-             ██   ██ ██   ██       │  FOCUS   : AI · MLOps · Agents│
-                                   └──────────────────────────────┘
-```
+### AI Engineering · Applied Machine Learning · MLOps
 
-**Applied AI · intelligent agents · predictive analytics · MLOps**
+Building thoughtful AI systems, from experiments to useful software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/ALIAQIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:e7199831@gmail.com)
+[GitHub](https://github.com/ALIAQIL) · [LinkedIn](https://www.linkedin.com/in/ali-aqil-496308332/)
 
 </div>
 
-```console
-$ whoami
-Ali Aqil — AI & Machine Learning Engineering Student at ENSIAS
+---
 
-$ cat mission.txt
-Building reliable AI systems that connect models to real products:
-APIs, data pipelines, evaluation, automation, and user-facing interfaces.
+## About
 
-$ ls focus/
-ai-agents/  genai/  rag/  mlops/  predictive-analytics/  research/
-```
+I’m an AI and Machine Learning engineering student at **ENSIAS in Rabat**, interested in the full path from data and models to dependable applications. I work on applied ML, LLM agents and RAG, computer vision, and the engineering around them.
 
-## Currently learning
+## Selected work
 
-LLM agents · RAG systems · model deployment · production-oriented ML pipelines
+| Project | What it explores |
+| --- | --- |
+| [CentaurDrug](https://github.com/ALIAQIL/CentaurDrug) | A human-in-the-loop medicinal chemistry copilot combining ADMET prediction with an agent workflow. Research prototype; not for clinical use. |
+| [FinGuard-AI](https://github.com/ALIAQIL/FinGuard-AI) | Fraud detection experiments with leakage-aware evaluation, model benchmarking, and streaming foundations. |
+| [Smart Product Recommender](https://github.com/ALIAQIL/Smart_Product_Recommender_for_Gaming-Gear_using_RAG_and_Amazon_Scraping) | Conversational discovery for gaming gear using retrieval augmented generation and product data. |
+| [Omarchy Audio Switcher](https://github.com/ALIAQIL/omarchy-audio-switcher) | A small Omarchy widget for switching audio output devices. |
 
-## Technical stack
+## Toolkit
 
-`Python` `JavaScript` `C` `R` `SQL` · `PyTorch` `scikit-learn` `XGBoost` `LangChain` `LangGraph` `OpenCV` · `FastAPI` `Django` `React` `PostgreSQL` `MySQL` · `Docker` `Kubernetes` `MLflow` `DVC` `Airflow` `Linux`
+**Languages** · Python · JavaScript · C · R · SQL  
+**ML & AI** · PyTorch · scikit-learn · XGBoost · LangChain · LangGraph · OpenCV  
+**Building** · FastAPI · Django · React · PostgreSQL · Docker · Kubernetes  
+**ML systems** · MLflow · DVC · Airflow · Linux
 
-## Education
+## Milestones
 
-**ENSIAS** — Engineering Degree in Computer Science & Artificial Intelligence · 2024–2027
-
-**CPGE Ibn Abdoune** — Mathematics & Physics · 2022–2024
-
-## Achievements
-
-- 3rd place — **IA & Villes Résilientes 2030** hackathon, Palm ID biometric verification system.
-- NVIDIA certification — **Rapid Application Development with Large Language Models**.
-- NVIDIA certification — **Building RAG Agents with LLMs**.
-
-## Interests
-
-Evaluated and deployable ML systems · LLM agents · RAG · predictive analytics · computer vision · robotics · research reproduction · CI/CD
-
-## Languages
-
-Arabic (native) · English (fluent) · French (advanced)
+- Engineering degree in Computer Science and AI, **ENSIAS** · 2024–2027
+- Mathematics and Physics preparatory classes, **CPGE Ibn Abdoune** · 2022–2024
+- 3rd place at the **IA & Villes Résilientes 2030** hackathon for a Palm ID biometric verification project
+- NVIDIA certifications in **Rapid Application Development with LLMs** and **Building RAG Agents with LLMs**
 
 <div align="center">
 
-### `echo "turning research into usable software"`
+*Curious about reliable AI, useful agents, and the details that make a prototype work.*
 
 </div>
